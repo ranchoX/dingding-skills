@@ -1,66 +1,51 @@
-# WeChat Skill
+# WeChat Skill（阿里钉自动化）
 
-Agent Skill for sending WeChat messages on macOS. Control WeChat via AI conversation to send text and images to contacts or groups.
+在 macOS 上用 **Node.js 22+** 与 **nut.js**（`@nut-tree-fork/nut-js`）驱动键鼠，向 **阿里钉** 发文字/图片。口语里的「微信」在本技能中指 **阿里钉**，不是腾讯微信。
 
-This skill follows the [Agent Skills specification](https://agentskills.io/specification) so it can be used by any skills-compatible agent, including Claude Code and Codex CLI.
+本仓库遵循 [Agent Skills 规范](https://agentskills.io/specification)，可在 Claude Code、Codex CLI 等环境中使用。
 
-## Installation
+## 安装
 
 ### Marketplace
-
-Add this skill to your project:
 
 ```bash
 /plugin marketplace add huangdijia/wechat-skills
 /plugin install wechat@wechat-skills
 ```
 
-### Codex CLI
+### 本地 / Codex CLI
 
-Copy the skills/ directory into your Codex skills path (typically ~/.codex/skills). See the Agent Skills specification for the standard skill format.
+将 `skills/` 拷到 Codex skills 目录（常见为 `~/.codex/skills`）。
 
-## Requirements
+### Runner
+
+```bash
+cd skills/wechat/runner
+npm install
+```
+
+说明：公开 npm 使用 `@nut-tree-fork/nut-js`。若改用官方 `@nut-tree/nut-js` 预编译包，见 [nut.js 安装说明](https://nutjs.dev/docs/installation)（可能需订阅或私有 registry）。
+
+## 环境要求
 
 - macOS 12+
-- Python 3.7+
-- WeChat desktop application (logged in)
-- Accessibility permissions enabled for your terminal/IDE
+- Node.js 22+
+- 已登录的阿里钉客户端
+- 为 **运行 Node 的终端或 IDE** 打开「系统设置 → 隐私与安全性 → **辅助功能**」
 
-Grant accessibility permissions:
+## 用法
 
-1. Open **System Settings** > **Privacy & Security** > **Accessibility**
-2. Add your terminal application (Terminal, iTerm2, or VS Code)
-3. Enable the toggle
+详见 [skills/wechat/SKILL.md](skills/wechat/SKILL.md)。示例：
 
-## Capabilities
-
-- **Send text messages** to contacts or groups by name
-- **Send images** from local file paths
-- **Combine text and images** in a single message
-
-## Examples
-
-Send a text message:
-
-```
-给张三发微信说"晚上一起吃饭"
-Send a message to "John Doe" saying "Hello!"
+```bash
+cd skills/wechat/runner
+node run.mjs --name "联系人" --message "你好"
 ```
 
-Send an image:
+## 能力
 
-```
-给李四发送图片 ~/Desktop/photo.png
-Send image ./screenshot.png to "Family Group"
-```
+- 按名称搜索联系人/群并发送文字
+- 发送本地图片（macOS 剪贴板）
+- 主路径失败时 Spotlight 回退；任务结束可截屏 + 可选模板校验
 
-Send both text and image:
-
-```
-给王五发消息"看看这个"并附带图片 ~/Downloads/image.jpg
-Send "Check this out!" with image ./chart.png to "Project Team"
-```
-
-## Notes
-
-Contact names must match exactly as they appear in WeChat (case-sensitive). During execution, do not use your mouse or keyboard as it will interfere with the automation.
+自动化执行时请勿操作键鼠。

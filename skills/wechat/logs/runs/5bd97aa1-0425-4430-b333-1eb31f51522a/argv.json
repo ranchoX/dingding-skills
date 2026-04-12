@@ -1,0 +1,9 @@
+{
+  "ts": "2026-04-10T13:31:42.576Z",
+  "argv": {
+    "no_verify": true,
+    "no_step_screenshots": true,
+    "name": "__cursor_smoke__",
+    "message": "smoke_ignore"
+  }
+}

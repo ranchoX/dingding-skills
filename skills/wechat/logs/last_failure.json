@@ -1,0 +1,13 @@
+{
+  "runId": "1818d3bc-d26d-471f-9b38-9a940a29999e",
+  "ts": "2026-04-10T13:07:51.961Z",
+  "sendOk": true,
+  "verifyOk": false,
+  "lastSendError": null,
+  "verifyError": "The \"path\" argument must be of type string. Received undefined",
+  "screenshot": "/Users/moyan/Documents/tech-project/dingding-skills/skills/wechat/logs/last-verify-screenshot.png",
+  "argv": {
+    "name": "小圆子兜兜",
+    "message": "我还在加班"
+  }
+}

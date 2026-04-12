@@ -1,0 +1,11 @@
+{
+  "name": "@wechat-runner/logging",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "description": "JSONL 任务日志、分步截图与发送流程编排（包裹搜索/发送等操作）"
+}

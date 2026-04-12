@@ -1,0 +1,7 @@
+{"ts":"2026-04-10T12:59:56.968Z","id":"after_focus","note":"聚焦应用完成（或 skip-open）","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T12:59:57.426Z","id":"after_dismiss_esc","note":"已连按 Esc 清理浮层","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T12:59:58.283Z","id":"after_search_hotkey","note":"已按全局搜索快捷键，搜索框应出现","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T13:00:00.059Z","id":"after_paste_contact_name","note":"已粘贴联系人名、尚未第一次回车：请对照截图是否搜到正确对象（发错人多发生在此步之后）","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T13:00:05.327Z","id":"after_open_chat_settle","note":"已尝试打开会话并等待 settle，即将点击输入区/粘贴消息","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T13:00:06.344Z","id":"after_click_chat_input","note":"已在主屏底部点击以尝试聚焦输入框（可用 --no-click-chat-input 关闭）","screenshot":null,"error":null,"captureRequested":false}
+{"ts":"2026-04-10T13:00:07.545Z","id":"before_send_text_paste","note":"即将把消息粘贴到当前焦点处","screenshot":null,"error":null,"captureRequested":false}

@@ -1,0 +1,21 @@
+{
+  "defaultSearchExtraEnters": 2,
+  "chatInputClickOffsetFromBottom": 110,
+  "delays": {
+    "afterSkipOpenMs": 600,
+    "afterFocusMs": 3600,
+    "afterSearchHotkeyMs": 600,
+    "afterSelectAllMs": 100,
+    "afterPasteNameMs": 1600,
+    "betweenExtraEnterMs": 600,
+    "beforeExtraEntersPauseMs": 1400,
+    "afterOpenChatSettleMs": 2600,
+    "beforeSendTextMs": 1200,
+    "afterPasteMessageMs": 1000,
+    "afterPasteImageMs": 650,
+    "afterSendPauseMs": 900
+  },
+  "fallbackDelayMultiplier": 1.35,
+  "dismissEscCount": 3,
+  "dismissEscPauseMs": 120
+}
